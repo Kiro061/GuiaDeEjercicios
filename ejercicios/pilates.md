@@ -2,3 +2,10 @@
 
 ## Descripción
 Pilates es un método de acondicionamiento físico que fortalece el core, mejora la postura y desarrolla flexibilidad mediante movimientos controlados y precisos.
+
+## Beneficios
+- Tonifica y fortalece los músculos profundos
+- Mejora significativamente la alineación corporal
+- Aumenta la conciencia corporal
+- Previene y alivia dolores de espalda
+- Desarrolla músculos largos y esbeltos
