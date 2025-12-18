@@ -16,3 +16,10 @@ Los ejercicios de flexibilidad mejoran el rango de movimiento de las articulacio
 3. No hacer rebotes
 4. Estirar hasta sentir tensión, no dolor
 5. Respirar profundamente durante los estiramientos
+
+## Consejos y Precauciones
+- Nunca estires en frío
+- No fuerces los estiramientos
+- Mantén la respiración fluida
+- Practica regularmente para mejores resultados
+- Evita estirar músculos lesionados
