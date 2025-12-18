@@ -16,3 +16,10 @@ El yoga es una práctica milenaria que combina posturas físicas, técnicas de r
 3. Realiza el saludo al sol como calentamiento
 4. Practica diferentes asanas según tu nivel
 5. Finaliza con savasana (postura de relajación)
+
+## Consejos y Precauciones
+- No compares tu práctica con la de otros
+- Respeta los límites de tu cuerpo
+- La respiración es tan importante como las posturas
+- Practica con el estómago vacío o ligero
+- Consulta con un instructor si tienes lesiones previas
