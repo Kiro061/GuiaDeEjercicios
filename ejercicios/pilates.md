@@ -9,3 +9,10 @@ Pilates es un método de acondicionamiento físico que fortalece el core, mejora
 - Aumenta la conciencia corporal
 - Previene y alivia dolores de espalda
 - Desarrolla músculos largos y esbeltos
+
+## Instrucciones
+1. Enfócate en la activación del powerhouse (centro de poder)
+2. Realiza movimientos lentos y controlados
+3. Coordina cada movimiento con la respiración
+4. Mantén la concentración en la ejecución precisa
+5. Practica de 3 a 5 veces por semana para mejores resultados
