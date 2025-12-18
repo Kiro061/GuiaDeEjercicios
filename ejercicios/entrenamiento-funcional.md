@@ -16,3 +16,10 @@ El entrenamiento funcional se enfoca en ejercicios que imitan movimientos cotidi
 3. Trabajar en diferentes planos de movimiento
 4. Integrar ejercicios de equilibrio y estabilidad
 5. Finalizar con estiramientos dinámicos
+
+## Consejos y Precauciones
+- Prioriza la calidad del movimiento sobre la cantidad
+- Adapta los ejercicios a tu nivel actual
+- Utiliza superficies inestables progresivamente
+- Mantén el core activado durante todos los ejercicios
+- Trabaja la simetría entre ambos lados del cuerpo
