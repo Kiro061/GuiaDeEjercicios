@@ -8,3 +8,10 @@ Los ejercicios de fuerza implican el uso de resistencia para desarrollar masa mu
 - Acelera el metabolismo
 - Previene lesiones
 - Mejora la postura
+
+## Instrucciones
+1. Realizar calentamiento articular de 5-10 minutos
+2. Ejecutar 3-4 series de 8-12 repeticiones por ejercicio
+3. Descansar 60-90 segundos entre series
+4. Mantener una técnica correcta
+5. Estirar al finalizar
