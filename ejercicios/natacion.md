@@ -16,3 +16,10 @@ La natación es un ejercicio de cuerpo completo realizado en el agua que combina
 3. Alterna entre diferentes estilos (crol, espalda, pecho, mariposa)
 4. Practica series de velocidad e intervalos
 5. Finaliza con nado suave y estiramientos
+
+## Consejos y Precauciones
+- Aprende técnica correcta antes de aumentar intensidad
+- Usa gafas protectoras para cuidar tus ojos
+- Respira de forma rítmica y bilateral
+- No nades inmediatamente después de comer
+- Asegúrate de nadar en áreas supervisadas
