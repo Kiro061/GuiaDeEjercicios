@@ -16,3 +16,10 @@ Pilates es un método de acondicionamiento físico que fortalece el core, mejora
 3. Coordina cada movimiento con la respiración
 4. Mantén la concentración en la ejecución precisa
 5. Practica de 3 a 5 veces por semana para mejores resultados
+
+## Consejos y Precauciones
+- La calidad del movimiento es más importante que la cantidad
+- Mantén la columna neutral durante los ejercicios
+- No contengas la respiración
+- Usa una colchoneta adecuada para mayor comodidad
+- Avanza gradualmente en la dificultad de los ejercicios
