@@ -9,3 +9,10 @@ El entrenamiento funcional se enfoca en ejercicios que imitan movimientos cotidi
 - Reduce el riesgo de lesiones cotidianas
 - Aumenta la estabilidad del core
 - Mejora la movilidad articular
+
+## Instrucciones
+1. Comenzar con ejercicios de movilidad articular
+2. Realizar movimientos multiarticulares (sentadillas, estocadas, empujes)
+3. Trabajar en diferentes planos de movimiento
+4. Integrar ejercicios de equilibrio y estabilidad
+5. Finalizar con estiramientos dinámicos
