@@ -9,3 +9,10 @@ El yoga es una práctica milenaria que combina posturas físicas, técnicas de r
 - Fortalece la conexión mente-cuerpo
 - Aumenta la fuerza muscular y la resistencia
 - Mejora la calidad del sueño y la concentración
+
+## Instrucciones
+1. Encuentra un espacio tranquilo y usa una esterilla
+2. Comienza con ejercicios de respiración (pranayama)
+3. Realiza el saludo al sol como calentamiento
+4. Practica diferentes asanas según tu nivel
+5. Finaliza con savasana (postura de relajación)
