@@ -9,3 +9,10 @@ El boxeo es un deporte de combate que combina entrenamiento cardiovascular inten
 - Quema un alto número de calorías (600-800 por hora)
 - Desarrolla confianza y disciplina
 - Tonifica todo el cuerpo, especialmente brazos y core
+
+## Instrucciones
+1. Calienta con saltos de cuerda (5-10 minutos)
+2. Practica la postura y guardia correcta
+3. Realiza combinaciones de golpes (jab, cross, gancho, uppercut)
+4. Trabaja en el saco o con pads durante rounds de 3 minutos
+5. Descansa 1 minuto entre rounds y estira al finalizar
