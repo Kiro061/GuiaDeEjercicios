@@ -9,3 +9,10 @@ Los ejercicios de flexibilidad mejoran el rango de movimiento de las articulacio
 - Alivia tensiones musculares
 - Mejora la circulación
 - Favorece la relajación
+
+## Instrucciones
+1. Calentar ligeramente antes de estirar
+2. Mantener cada estiramiento 15-30 segundos
+3. No hacer rebotes
+4. Estirar hasta sentir tensión, no dolor
+5. Respirar profundamente durante los estiramientos
