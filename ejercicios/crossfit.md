@@ -16,3 +16,10 @@ CrossFit es un programa de entrenamiento de alta intensidad que combina elemento
 3. Ejecuta el WOD (Workout of the Day) según tu nivel
 4. Escala los ejercicios si es necesario
 5. Enfría con estiramientos y trabajo de movilidad
+
+## Consejos y Precauciones
+- La técnica siempre es más importante que la velocidad
+- Escucha a tu cuerpo y conoce tus límites
+- Descansa adecuadamente entre entrenamientos intensos
+- No sacrifiques el rango de movimiento completo
+- Busca coaching certificado especialmente al iniciar
