@@ -9,3 +9,10 @@ La natación es un ejercicio de cuerpo completo realizado en el agua que combina
 - Mejora la capacidad pulmonar y cardiovascular
 - Ayuda a mantener un peso saludable
 - Reduce el estrés y mejora el sueño
+
+## Instrucciones
+1. Realiza un calentamiento fuera del agua (5 minutos)
+2. Comienza con nado suave durante 5-10 minutos
+3. Alterna entre diferentes estilos (crol, espalda, pecho, mariposa)
+4. Practica series de velocidad e intervalos
+5. Finaliza con nado suave y estiramientos
