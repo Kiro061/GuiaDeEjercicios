@@ -16,3 +16,10 @@ El ciclismo es una actividad cardiovascular de bajo impacto que puede practicars
 3. Alterna entre diferentes intensidades
 4. Mantén una cadencia de 80-100 rpm
 5. Finaliza con enfriamiento de 5-10 minutos
+
+## Consejos y Precauciones
+- Usa casco siempre que salgas al exterior
+- Mantén una postura erguida, evita encorvar la espalda
+- Hidratate antes, durante y después del ejercicio
+- Revisa la bicicleta regularmente (frenos, llantas, cadena)
+- Aumenta gradualmente la distancia e intensidad
